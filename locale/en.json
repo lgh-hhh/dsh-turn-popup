@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Completion popup",
+    "description": "When a task or conversation turn finishes, show a system notification or a bottom-right card and take you back to that session on click. Background-only by default, with sound, quiet hours and a test button. Turn off Enable in Settings to stop reminders; the plugin reads no conversation content and makes no network calls.",
+    "detail": "docs/DETAIL.md"
+  }
+}
