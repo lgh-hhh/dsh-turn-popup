@@ -305,7 +305,7 @@ ok.push('isWatched: visibility + focus')
 
 {
   const manifest = JSON.parse(await readFile(new URL('package.json', root), 'utf8'))
-  assert.equal(manifest.name, 'dsh-task-popup')
+  assert.equal(manifest.name, 'dsh-turn-popup')
   assert.equal(manifest.dsh.bundle.patch, './cordis.patch.yml')
   assert.equal(manifest.dsh.client.platform, 'web')
   assert.ok(manifest.exports['./client'])
@@ -313,8 +313,8 @@ ok.push('isWatched: visibility + focus')
   assert.ok(manifest.exports['./icon'])
 
   const patch = await readFile(new URL('cordis.patch.yml', root), 'utf8')
-  assert.match(patch, /id:\s*task-popup/)
-  assert.match(patch, /name:\s*dsh-task-popup/)
+  assert.match(patch, /id:\s*turn-popup/)
+  assert.match(patch, /name:\s*dsh-turn-popup/)
 
   for (const locale of ['zh', 'en']) {
     const dict = JSON.parse(await readFile(new URL(`locale/${locale}.json`, root), 'utf8'))

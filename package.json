@@ -1,7 +1,6 @@
 {
-  "name": "dsh-task-popup",
+  "name": "dsh-turn-popup",
   "version": "0.1.0",
-  "private": true,
   "description": "DSH 完成提醒：任务/对话一轮结束时，在右下角用系统通知或应用内卡片提醒，点击回到对应会话。",
   "type": "module",
   "license": "MIT",
