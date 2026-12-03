@@ -17,7 +17,7 @@
  * an ErrorBoundary; resources are released through `ctx.effect`.
  */
 window.__ModuleLoader__.load({
-  id: 'dsh-task-popup',
+  id: 'dsh-turn-popup',
   factory(require) {
     const React = require('react')
     const h = React.createElement

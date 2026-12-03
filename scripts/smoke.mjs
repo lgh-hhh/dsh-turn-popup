@@ -114,8 +114,9 @@ globalThis.document = {
 
 await import(new URL('client.js', root))
 assert.ok(captured, 'client.js must call __ModuleLoader__.load')
-assert.equal(captured.id, 'dsh-task-popup')
-ok.push('client: loader id is dsh-task-popup')
+const pkg = JSON.parse(await readFile(new URL('package.json', root), 'utf8'))
+assert.equal(captured.id, pkg.name, 'client loader id must equal the package name')
+ok.push('client: loader id matches the package name')
 
 const mod = captured.factory((name) => {
   if (name === 'react') return fakeReact()
